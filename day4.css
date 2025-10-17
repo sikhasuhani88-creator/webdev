@@ -1,0 +1,31 @@
+*{
+    padding: 0;
+    margin: 0;
+
+}
+
+/* shortcut  - p:0 */
+
+
+.boxes{
+    width:30px;
+    height:30px;
+    background-color: rgb(255, 0, 76);
+    padding:20px;
+    margin: 20px;
+    border: 5px solid rgb(37, 42, 189);
+}
+.box{
+    background-color: blueviolet;
+    display: flex;
+    justify-content: space-around;
+    align-items: center ;
+    gap: 50px;
+
+}
+.image{
+     width:100vw;
+     height: 100vh;
+    background-image:url("//omnispace.blob.core.windows.net/strapi-prod/2022-09-19/TRAC_Big_Bus_Seat_59_7a8385c32b.png");
+    background-size: cover;
+}
